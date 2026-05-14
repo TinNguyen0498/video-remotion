@@ -25,7 +25,7 @@ export const Title: React.FC<{
   const videoConfig = useVideoConfig();
   const frame = useCurrentFrame();
 
-  const words = titleText.split(" ");
+    const words = titleText.split(" ");
 
   return (
     <h1 style={title}>
